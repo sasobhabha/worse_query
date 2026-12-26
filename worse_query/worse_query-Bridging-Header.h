@@ -4,3 +4,6 @@
 
 #include "worse_query.h"
 #include "pathleak.h"
+#import "MobileGestaltAccess.h"
+#import "SpringBoardEngine.h"
+#import "bridging_header.h"
